@@ -1,7 +1,9 @@
+
+
 # Gitlab windows1251 issue fix
 
 ## Current FIX
-Version Gitlab **11.1.4**
+Version Gitlab **11.1.4**: the fix forces windows-1251 before converting to UTF-8.
 
 #### encoding_helper.rb
 * Source file: [encoding_helper.rb](https://github.com/xRayDev/gitlab_windows1251/blob/b211d889a55716f6794e1e3157558853e7fa42d8/encoding_helper.rb)
